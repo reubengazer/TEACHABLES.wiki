@@ -5,6 +5,8 @@
 * two variables can be clearly associated, but have a correlation coefficient of 0
 * correlation coefficients are a poor way of determining variable association 
 
+**Update: In the time since I've written this, I came across [an article](https://towardsdatascience.com/rip-correlation-introducing-the-predictive-power-score-3d90808b9598) that tackles this exact concept and provides a more universal measure of "related-ness" than linear correlation.**
+
 ## Introduction
 We often compute the _correlation_ between two features/variables to produce some metric of "similarity" or "association" between the features. More colloquially, we might say that two features are _correlated_ if there is some recognizable pattern between the values in one and the other. We confirm this by Googling the definition of _correlation_, and find:
 
